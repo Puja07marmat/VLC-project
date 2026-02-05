@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!--browser reset-->
+    <link rel="stylesheet" href="reset.css">
+    <!--new styling specific to this application -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <header>
+        <div class="title-bar">
+            <img src="./image.png" alt="vlc logo" class="title-img">
+           
+            <h1 class="title">VLC media player</h1>
+        </div>
+        <div class="menu-bar">
+            <div class="menu">
+                <div class="menu-btn" id="videoBtn">Open</div>
+               <input type="file" class="videoInput" id="videoInput">
+            </div>
+            <div class="menu">
+                <div class="menu-btn">Playback</div>
+                 <ul class="menu-items">
+                    <li id="speedUp">speedUp</li>
+                    <li id="speedDown">speedDown</li>
+                 </ul> 
+            </div>
+            <div class="menu">
+                <div class="menu-btn">Audio</div>
+                  <ul class="menu-items">
+                    <li id="volumeUp">Volume Up</li>
+                    <li id="volumeDown">Volume Down</li>
+                  </ul>
+                
+
+            </div>
+            
+        </div>
+    </header>
+    <main id="main"></main>
+    <div class="toast"></div>
+    <footer style="margin-left:5rem;">
+        <i class="fa fa-play" aria-hidden="true"></i>
+        <i class="fa fa-pause" aria-hidden="true"></i>
+        <i class="fa fa-arrows-alt" aria-hidden="true" id="fullScreen"></i>
+        <i class="fa fa-forward" aria-hidden="true"></i>
+        <i class="fa fa-backward" aria-hidden="true"></i>
+
+    </footer>
+</body>
+<script src="script.js"></script>
+ 
+</html>
